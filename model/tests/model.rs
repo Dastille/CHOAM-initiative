@@ -57,7 +57,7 @@ fn reference_bom_counts() {
 #[test]
 fn closer_stud_spacing_needs_more_studs() {
     let mut fp = REFERENCE_UNIT;
-    fp.stud_spacing_in = 16.0;
+    fp.stud_spacing_in = COMPARISON_STUD_SPACING_IN;
     assert!(shell_bom(fp).unwrap().stud_pieces > shell_bom(REFERENCE_UNIT).unwrap().stud_pieces);
 }
 
