@@ -245,6 +245,12 @@ pub const REFERENCE_UNIT: Footprint = Footprint {
     stud_spacing_in: 24.0,
 };
 
+/// Closer stud spacing (inches on centre) used only as a comparison case: the
+/// paper states that the reference spacing uses fewer studs than this, and the
+/// test `closer_stud_spacing_needs_more_studs` checks it. A design comparison,
+/// not a code requirement or a sourced figure.
+pub const COMPARISON_STUD_SPACING_IN: f64 = 16.0;
+
 /// One BOM line.
 #[derive(Debug, Clone, PartialEq)]
 pub struct BomLine {
@@ -402,6 +408,8 @@ pub const README_TEMPLATE: &str = include_str!("../templates/README.md");
 pub const CLAIMS_TEMPLATE: &str = include_str!("../templates/CLAIMS.md");
 /// Allowlist of numbers in the templates that are not model output.
 pub const ALLOWLIST: &str = include_str!("../numbers-allowlist.tsv");
+/// Reference tag to committed excerpt file(s) (`model/source-refs.tsv`).
+pub const SOURCE_REFS: &str = include_str!("../source-refs.tsv");
 /// Claim rows rendered into `CLAIMS.md` (`model/claims.tsv`).
 pub const CLAIMS_DATA: &str = include_str!("../claims.tsv");
 
@@ -757,6 +765,10 @@ fn scenario_values(fp: Footprint, bom: &ShellBom) -> Vec<Value> {
         input("unit.width_ft", format!("{:.0}", fp.width_ft)),
         input("unit.height_ft", format!("{:.0}", fp.wall_height_ft)),
         input("unit.spacing_in", format!("{:.0}", fp.stud_spacing_in)),
+        input(
+            "unit.alt_spacing_in",
+            format!("{COMPARISON_STUD_SPACING_IN:.0}"),
+        ),
         input("unit.sqft", format!("{:.0}", bom.floor_sqft)),
         derived(
             "unit.height_m",

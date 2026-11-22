@@ -17,7 +17,7 @@ All accesses were on 2026-10-18 (America/New_York).
 
 | # | Claim | Source (URL + locator) or calculation | Status |
 | --- | --- | --- | --- |
-| 1 | Canada needs 430k–480k starts/yr to 2035; 477,840 central; BAU 245,000 | CMHC 2025, Figures 12–13 https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/research-reports/accelerate-supply/canadas-housing-supply-shortages-a-new-framework | verified |
+| 1 | Canada needs 430,000–480,000 starts/yr to 2035; 477,840 central; BAU 245,000 | CMHC 2025, Figures 12–13 https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/research-reports/accelerate-supply/canadas-housing-supply-shortages-a-new-framework | verified |
 | 2 | Adequate housing declared a human right (federal policy) | National Housing Strategy Act s.4 https://laws-lois.justice.gc.ca/eng/acts/N-11.2/section-4.html | verified |
 | 3 | UBS = 7 services incl. shelter, free at point of need | UCL IGP 2017, "What are Universal Basic Services?" https://discovery.ucl.ac.uk/id/eprint/10080175/ | verified |
 | 4 | Toronto PV potential 1,163 kWh/kWp/yr (latitude tilt); December 51 kWh/kWp | NRCan municip_potentiel-potential.csv, row Ontario/Toronto, Annual and December | verified |
@@ -29,7 +29,7 @@ All accesses were on 2026-10-18 (America/New_York).
 | 10 | Energy-only payback at Tier 1 76.8 yr ($50k) / 122.8 yr ($80k) | `model` E4–E5 | derived (at Tier 1) |
 | 11 | v1.0 "5–7 yr ROI via revenue" | `model` E11–E12: a 7 yr energy payback on a $50k unit needs $1.23/kWh, which exceeds OEB's highest price (37.7 ¢) by a factor of 3.3; the 7 yr ceiling is $4,558.96–$15,345.78 across OEB prices (E7–E10) | contradicted (energy at every OEB price; other revenue unverified) |
 | 12 | Modular cuts schedules 20–50%; "more than 20 percent" construction-cost savings at scale | McKinsey 2019, "Potential for profound impact" https://www.mckinsey.com/capabilities/operations/our-insights/modular-construction-from-projects-to-products | verified |
-| 13 | Off-site cuts time 40–50%; saves "up to 20 percent on the cost of construction" (3–4 storey wood multifamily) | Terner Center 2017, "Cost Savings" and "Time Savings" https://ternercenter.berkeley.edu/wp-content/uploads/2020/08/offsite_construction.pdf | verified |
+| 13 | Off-site cuts time 40–50%; saves "up to 20 percent on the cost of construction" (three- or four-storey wood multifamily) | Terner Center 2017, "Cost Savings" and "Time Savings" https://ternercenter.berkeley.edu/wp-content/uploads/2020/08/offsite_construction.pdf | verified |
 | 14 | v1.0 "lower costs by 20–30%" | Items 12–13: "more than 20 percent" and "up to 20 percent"; neither quantifies 30% | partly verified |
 | 15 | 2D panels ship ~250 km for ~$8/m² vs ~$45/m² for 3D | McKinsey 2019 full report, section on 2D panels https://www.mckinsey.com/~/media/mckinsey/business%20functions/operations/our%20insights/modular%20construction%20from%20projects%20to%20products%20new/modular-construction-from-projects-to-products-full-report-new.pdf | unverified (full-report PDF timed out from the audit box on the 2026-10-18 re-check, so these figures are not used in the paper) |
 | 16 | ICC/MBI off-site standards are 1200-2021, 1205-2021, 1210-2023; "ICC 1220" does not exist | https://codes.iccsafe.org/content/ICCMBIOSCS2023P1 (title lists exactly these three) | verified |
