@@ -3,7 +3,7 @@
 Codex for Housing, Off-Grid Architecture & Mobility
 
 **Version 2.0** · 2026-10-18 · Author: Ashlynn ([Dastille](https://github.com/Dastille))
-History: v1.0 (2025-09-03) was drafted by Ashlynn with Grok 4 and carries her manifesto. v1.1 and v1.2 (August 2026) were automated rewrites. v2.0 restores her thesis and adds sources, derivations and limitations. Appendix A lists every change.
+History: v1.0 (2025-09-03) was drafted by the author and carries her manifesto. v1.1 and v1.2 (August 2026) were automated rewrites. v2.0 restores her thesis and adds sources, derivations and limitations. Appendix A lists every change.
 
 ## Author's statement (values, not empirical claims)
 
@@ -35,7 +35,7 @@ Definitions used throughout:
 
 ## 2. Vision vs feasible (summary)
 
-| Ashlynn's idea (v1.0) | Status | What the evidence says | What would have to change |
+| The author's idea (v1.0) | Status | What the evidence says | What would have to change |
 | --- | --- | --- | --- |
 | Government-provided modular tiny homes as a UBS floor | **Kept (restored)** | Consistent with NHSA s.4 policy [NHSA-2019]. The scale gap is {{s3.gap}} starts/yr above business-as-usual (S3) | A funded program. One factory at {{factory.large}} units/yr meets {{s2.share}}% of annual need (S2) |
 | Revenue-positive / fiscal neutrality via solar net metering | **Kept as goal; infeasible as cash in Ontario today** | Net metering pays on-bill credits only; credits expire after 12 months [OEB-NM] (E2c = ${{e2.cash}}) | A cash export tariff or a public virtual power plant (VPP) contract. Otherwise "revenue" means avoided public cost |
@@ -56,13 +56,13 @@ Definitions used throughout:
 
 | Requirement | Source | Question | Decision |
 | --- | --- | --- | --- |
-| 200–400 sq ft modular unit | Ashlynn v1.0 | Is the size legal as a dwelling where it is built? | Keep. Check against the code in force (2024 OBC in Ontario [OBC-2024]) per site |
-| Government-provided | Ashlynn v1.0 | Who pays? | Keep. A public body pays capital and land (section 9) |
+| 200–400 sq ft modular unit | Author v1.0 | Is the size legal as a dwelling where it is built? | Keep. Check against the code in force (2024 OBC in Ontario [OBC-2024]) per site |
+| Government-provided | Author v1.0 | Who pays? | Keep. A public body pays capital and land (section 9) |
 | Land owned by the occupant; volunteer labour | v1.2 rewrite (not hers) | Contradicts the floor for people without housing | **Delete.** Labour is costed at the Ontario median wage (L1–L3) |
-| 5–10 kW solar per unit | Ashlynn v1.0 | Is it sized for revenue that Ontario will not pay in cash? | Keep {{kwp.ref}} kWp as reference. Size to measured load in the pilot |
-| Net-metering revenue | Ashlynn v1.0 | Is it cash? | No in Ontario (E2c). Reclassify as an occupant bill offset |
-| Compute revenue | Ashlynn v1.0 | Is there a buyer? | Unverified. Keep opt-in, carry no compute revenue in the model until a contract exists |
-| Blockchain tracking | Ashlynn v1.0 | Does it prevent graft? | Partly [WEF-2020]. Keep, paired with OCDS |
+| 5–10 kW solar per unit | Author v1.0 | Is it sized for revenue that Ontario will not pay in cash? | Keep {{kwp.ref}} kWp as reference. Size to measured load in the pilot |
+| Net-metering revenue | Author v1.0 | Is it cash? | No in Ontario (E2c). Reclassify as an occupant bill offset |
+| Compute revenue | Author v1.0 | Is there a buyer? | Unverified. Keep opt-in, carry no compute revenue in the model until a contract exists |
+| Blockchain tracking | Author v1.0 | Does it prevent graft? | Partly [WEF-2020]. Keep, paired with OCDS |
 | ICC 1220 interfaces | v1.0 (error) | Does it exist? | No. Replace with ICC/MBI 1200/1205/1210 and CSA A277 |
 | 36-inch clearances | v1.1 rewrite | Source? | No source. Keep accessibility as a requirement and take dimensions from the applicable code |
 | Factory $1–2B | v1.0 | Source? | None. Delete the number |
@@ -115,7 +115,7 @@ Food vouchers and health ties come through existing programs. Household-manageme
 
 ## 7. Open-source strategy
 - **Hardware.** CERN OHL-S v2 (strongly reciprocal) [CERN-OHL].
-- **Software.** GPL-3.0 (Ashlynn's v1.0 choice) [GPL-3]. This repository is AGPL-3.0 [AGPL-3], set in her first commit. The two licences are compatible.
+- **Software.** GPL-3.0 (the author's v1.0 choice) [GPL-3]. This repository is AGPL-3.0 [AGPL-3], set in her first commit. The two licences are compatible.
 - **Governance.** A steering committee with public input, and OSHWA certification as a credibility check.
 - **Hosting.** Her stated preference is GitLab/Codeberg. The canonical copy is currently on GitHub, and mirrors are welcome.
 
@@ -169,7 +169,7 @@ The public-finance case is avoided costs: shelter, health and emergency services
 This paper, the README and CLAIMS.md are rendered from `model/templates/` by `cargo run -q -p choam-model -- --write`. `cargo test` (from a clean clone) checks:
 1. Every derivation behaves as specified, and invalid inputs are rejected.
 2. Each committed document is byte-identical to a fresh render, so any hand edit to a model-derived number anywhere in it (prose, tables or the generated block) fails.
-3. Every other number in the templates is on `model/numbers-allowlist.tsv` with its location (a line context), its kind (source quote, Ashlynn's figure, identifier or date) and its source; a number that is neither generated nor allowlisted fails, and an allowlisted quote may not equal a model-derived value.
+3. Every other number in the templates is on `model/numbers-allowlist.tsv` with its location (a line context), its kind (source quote, the author's figure, identifier or date) and its source; a number that is neither generated nor allowlisted fails, and an allowlisted quote may not equal a model-derived value.
 
 CI runs fmt, clippy (pedantic, warnings denied), the tests (including doctests), `cargo audit` and `cargo deny`. Pilot metrics are listed in section 8, and a third-party audit comes before scale-up.
 

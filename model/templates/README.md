@@ -30,7 +30,7 @@ cargo run -q -p choam-model -- --write    # re-renders the paper, README and CLA
 
 ## Licences
 
-Repository: AGPL-3.0. Hardware documentation: CERN OHL-S v2. Software may also use GPL-3.0, Ashlynn's v1.0 choice.
+Repository: AGPL-3.0. Hardware documentation: CERN OHL-S v2. Software may also use GPL-3.0, the author's v1.0 choice.
 
 ## Contribute
 

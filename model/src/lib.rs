@@ -380,15 +380,15 @@ pub fn labour_cad(hours: f64) -> Result<f64, ModelError> {
 // Scenario parameters (not sourced facts; each is named in the paper)
 // ---------------------------------------------------------------------------
 
-/// Array sizes evaluated: 5 kWp (reference) and 10 kWp (Ashlynn's v1.0 upper bound).
+/// Array sizes evaluated: 5 kWp (reference) and 10 kWp (the author's v1.0 upper bound).
 pub const ARRAY_KWP: [f64; 2] = [5.0, 10.0];
-/// Unit-cost target range, CAD (Ashlynn's v1.0 target; unverified).
+/// Unit-cost target range, CAD (the author's v1.0 target; unverified).
 pub const UNIT_COST_CAD: [f64; 2] = [50_000.0, 80_000.0];
-/// ROI horizons, years (Ashlynn's v1.0 "5-7 year ROI").
+/// ROI horizons, years (the author's v1.0 "5-7 year ROI").
 pub const ROI_YEARS: [f64; 2] = [5.0, 7.0];
 /// Labour sensitivity points, hours (no source; not an estimate).
 pub const LABOUR_HOURS: [f64; 3] = [100.0, 200.0, 400.0];
-/// Factory output, units/yr (Ashlynn's v1.0 figures).
+/// Factory output, units/yr (the author's v1.0 figures).
 pub const FACTORY_UNITS_PER_YR: [f64; 2] = [1_000.0, 2_000.0];
 
 // ---------------------------------------------------------------------------
