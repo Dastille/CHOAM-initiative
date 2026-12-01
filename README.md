@@ -8,7 +8,7 @@ CHOAM is a public standard for modular housing: affordable, off-grid capable, di
 
 ## Read this first
 
-The design document is [CHOAM-Idea_Draft.md](CHOAM-Idea_Draft.md) (v1.1). v1.0 shipped with leftover `<grok:render>` citation widgets that broke the markdown. Those are stripped. Claims remain a **blueprint**, not a procurement spec.
+The design document is [CHOAM-Idea_Draft.md](CHOAM-Idea_Draft.md) (v1.1). v1.0 shipped with leftover citation render widgets that broke the markdown. Those are stripped. Claims remain a **blueprint**, not a procurement spec.
 
 ## What CHOAM specifies
 
