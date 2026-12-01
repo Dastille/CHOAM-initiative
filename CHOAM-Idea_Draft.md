@@ -11,7 +11,7 @@ It is the standard the world deserves—alive, shared, unbreakable.
 
 **Version 1.1** (v1.0 citation widgets stripped; numbers still illustrative)  
 **Date: September 3, 2025 · repaired August 2026**  
-**Authors: Conceptualized with Grok, maintained by Dastille.**
+**Maintained by Dastille.**
 
 ## Table of Contents
 
